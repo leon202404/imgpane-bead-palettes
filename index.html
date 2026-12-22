@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ImgPane Fuse Bead Palettes (614 Colors) &amp; CIEDE2000 Reference</title>
+  <meta name="description" content="Open-source reference for 614 Perler, Hama Midi, Artkal S, Mard 2.6mm and Japanese Kawada fuse bead colors with CIEDE2000 matching and 29x29 pegboard printing formulas." />
+  <style>
+    :root { --bg:#f6efe3; --card:#fffdf8; --ink:#1f1c18; --muted:#5e554a; --line:#dfd4c2; --accent:#d94e2a; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+    main { max-width:860px; margin:0 auto; padding:40px 20px 64px; }
+    h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+    h2 { margin-top:32px; font-size:1.35rem; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px 24px; margin:20px 0; }
+    a { color:var(--accent); font-weight:600; }
+    table { width:100%; border-collapse:collapse; margin-top:12px; font-size:0.95rem; }
+    th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+    th { background:#efe5d4; }
+    .langs { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; padding:0; list-style:none; }
+    .langs li { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ImgPane Fuse Bead Palettes &amp; CIEDE2000 Reference</h1>
+    <p>An open-source MIT reference covering <strong>614 standard opaque bead colors</strong> across 5 separate brands — US Perler, Hama Midi, Artkal S, Mard 2.6 mm, and Japanese Kawada パーラービーズ — built for the 100% browser-local <a href="https://imgpane.com/?utm_source=github.io">ImgPane Perler Bead Pattern Maker</a>.</p>
+
+    <div class="card">
+      <h2>5-Brand Palette Comparison (614 Opaque Colors)</h2>
+      <table>
+        <thead>
+          <tr><th>Brand</th><th>Bead Size</th><th>Colors</th><th>Pegboard</th><th>Region</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Perler</strong></td><td>5 mm</td><td>102</td><td>29 &times; 29 (841 beads)</td><td>US, Canada</td></tr>
+          <tr><td><strong>Hama Midi</strong></td><td>5 mm</td><td>65</td><td>29 &times; 29 (841 beads)</td><td>Europe</td></tr>
+          <tr><td><strong>Artkal S</strong></td><td>5 mm</td><td>155</td><td>Standard 5 mm boards</td><td>Global online</td></tr>
+          <tr><td><strong>Mard</strong></td><td>2.6 mm mini</td><td>221</td><td>Mini pegboards</td><td>East Asia / TW / HK</td></tr>
+          <tr><td><strong>Kawada パーラービーズ</strong></td><td>5 mm</td><td>71</td><td>Kawada square plates</td><td>Japan (separate from US Perler)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>29 &times; 29 Pegboard &amp; A4 Printing Formula</h2>
+      <ul>
+        <li>One large square pegboard holds <strong>29 &times; 29 = 841 beads</strong>.</li>
+        <li>Boards needed: <code>ceil(width / 29) &times; ceil(height / 29)</code> (e.g. 58 &times; 58 = 4 boards).</li>
+        <li>Physical width: <code>width &times; 0.5 cm</code> for 5 mm beads, or <code>width &times; 0.26 cm</code> for 2.6 mm mini beads.</li>
+        <li>Print multi-board A4 PDFs at <strong>100% / Actual Size</strong> with <strong>Fit to Page disabled</strong>.</li>
+      </ul>
+    </div>
+
+    <h2>Free 100% Browser-Local Bead Pattern Maker (8 Languages)</h2>
+    <ul class="langs">
+      <li><a href="https://imgpane.com/?utm_source=github.io">English — Perler Bead Pattern Maker</a></li>
+      <li><a href="https://imgpane.com/ja?utm_source=github.io">日本語 — アイロンビーズ図案作成メーカー</a></li>
+      <li><a href="https://imgpane.com/ko?utm_source=github.io">한국어 — 펄러비즈 도안 만들기</a></li>
+      <li><a href="https://imgpane.com/de?utm_source=github.io">Deutsch — Bügelperlen Vorlagen Generator</a></li>
+      <li><a href="https://imgpane.com/fr?utm_source=github.io">Français — Modèle Perles à Repasser</a></li>
+      <li><a href="https://imgpane.com/es?utm_source=github.io">Español — Plantillas Hama Beads Gratis</a></li>
+      <li><a href="https://imgpane.com/pt-BR?utm_source=github.io">Português (BR) — Moldes Pixel Art</a></li>
+      <li><a href="https://imgpane.com/zh-TW?utm_source=github.io">繁體中文 — 免費拼豆圖紙產生器</a></li>
+    </ul>
+
+    <p style="margin-top:28px;color:var(--muted);font-size:0.9rem;">Source code &amp; zero-dependency CIEDE2000 matcher script: <a href="https://github.com/leon202404/imgpane-bead-palettes">github.com/leon202404/imgpane-bead-palettes</a> (MIT License).</p>
+  </main>
+</body>
+</html>
